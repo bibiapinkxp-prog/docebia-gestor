@@ -1,0 +1,1 @@
+export { useIngredient as useIngredients } from '@/modules/ingredientes/hooks/useIngredient';

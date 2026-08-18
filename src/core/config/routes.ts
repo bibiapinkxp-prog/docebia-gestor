@@ -1,0 +1,18 @@
+export const ROUTES = {
+  DASHBOARD: '/',
+  PRODUTOS: '/produtos',
+  ESTOQUE: '/estoque',
+  FICHAS_TECNICAS: '/fichas-tecnicas',
+  PRECIFICACAO: '/precificacao',
+  PEDIDOS: '/pedidos',
+  VENDAS: '/vendas',
+  CLIENTES: '/clientes',
+  PRODUCAO: '/producao',
+  COMPRAS: '/compras',
+  EMBALAGENS: '/embalagens',
+  FINANCEIRO: '/financeiro',
+  PLANEJAMENTO: '/planejamento',
+  AUTOMACOES: '/automacoes',
+  ASSISTANTE: '/assistente',
+  CONFIGURACOES: '/configuracoes',
+} as const;
